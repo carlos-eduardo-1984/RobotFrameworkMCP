@@ -34,6 +34,12 @@ Three commands and a sentence. That's the whole setup.
 
 ### 1️⃣ Install it as a tool
 
+Pre-requirements?
+> Install Python +v3,12
+> As admin install on Powershell > winget install astral-sh.uv  # To enable uv commands
+> Install VScode, and extensions (GitHub copilot and do the login) # To enable agent terminals
+> Install Vscode extensions Material Icon themes, Save Typing, Dracula, Robocorp # To enable robot framework
+
 ```bash
 # Everything (Browser, Selenium, Appium, Requests, Database)
 uv tool install "rf-mcp[all]"
