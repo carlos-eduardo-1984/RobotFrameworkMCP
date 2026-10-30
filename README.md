@@ -19,11 +19,9 @@ Robot Framework: open source, and always evolving.
 > **[configuration](docs/CONFIGURATION.md)**, and **[worked examples](docs/EXAMPLES.md)**.
 
 **📺 Video Tutorial**
-
-[![RobotMCP Tutorial](https://img.youtube.com/vi/CBXGEn8jRtU/0.jpg)](https://www.youtube.com/watch?v=CBXGEn8jRtU)
+https://www.youtube.com/watch?v=CBXGEn8jRtU
 
 **Intro**
-
 https://github.com/user-attachments/assets/ad89064f-cab3-4ae6-a4c4-5e8c241301a1
 
 ---
